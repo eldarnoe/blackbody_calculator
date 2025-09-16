@@ -1,0 +1,44 @@
+Privacy Policy for Blackbody Calculator
+
+Effective Date: 9/16/2025
+
+Blackbody Calculator (“the App”) is developed and published by Eldar Noe (“we,” “our,” or “us”).
+
+1. Information We Collect
+
+The App does not collect, store, or transmit any personal information.
+All calculations, plotting, and file generation occur entirely on your device.
+
+2. Optional File Sharing
+
+The App allows you to export or share calculation results (CSV or image files) using your device’s standard sharing options.
+
+Any sharing action is initiated only by you.
+
+We do not receive, store, or track the content you share.
+
+Shared files are handled solely by the third-party apps or services you select (e.g., email, cloud storage). Their use of data is governed by their own privacy policies.
+
+3. Permissions
+
+The App uses the WRITE/READ access to app-specific external storage only to create and share the CSV and PNG files that you request.
+It does not access contacts, location, camera, microphone, or any other personal data.
+
+4. Third-Party Services
+
+The App contains no third-party analytics, advertising, or tracking libraries.
+
+5. Children’s Privacy
+
+Because the App collects no personal data, it is safe for all ages.
+Parents and guardians remain responsible for supervising device usage.
+
+6. Changes to This Policy
+
+If we ever make material changes to this policy, we will update this page and modify the “Effective Date” above.
+The latest version will always be available at the same URL.
+
+7. Contact
+
+If you have any questions or concerns about this policy, please contact:
+Email: eldar@psi.edu
